@@ -1,3 +1,4 @@
+MIT LICENSE
 # Serpent — snake for the VISE phone
 
 A classic snake game as a phone app for VISE (GTA VI 1.0.2.1, every
